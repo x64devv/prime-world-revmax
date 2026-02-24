@@ -1,0 +1,169 @@
+{
+    "currency":"GBP",
+    "branchName":"S0001",
+    "invoiceNumber":"00000P0001000000056",
+    "invoiceAmount":"1.1",
+    "invoiceTaxAmount":"0.1",
+    "istatus":"1",
+    "cashier":"Max Aries",
+    "invoiceComment":"",
+    "itemsXML":
+    [
+        {
+            "hh":"1",
+            "itemcode":"10000",
+            "itemnamE1":"Milk 1 l",
+            "itemnamE2":"",
+            "qty":"1",
+            "price":"1.10",
+            "amt":"1",
+            "tax":"0.1",
+            "taxr":"0.00"
+        }
+    ],
+            "currenciesXML":
+            [
+                {
+                    "name":"GBP",
+                    "amount":"1.10",
+                    "rate":"0.00"
+                    }
+            ]
+  }
+
+  {
+    "currency":"GBP",
+    "branchName":"S0001",
+    "invoiceNumber":"00000P0001000000061",
+    "customerName":"Brad and sons Ltd",
+    "customerVatNumber":"733885789",
+    "customerAddress":"102 Ring Road",
+    "customerTelephone":"849 5544",
+    "customerBPN":"",
+    "invoiceAmount":"1.1",
+    "invoiceTaxAmount":"0.1",
+    "istatus":"1",
+    "cashier":"Max Aries",
+    "invoiceComment":"",
+    "itemsXml":
+    [
+        {
+            "hh":"1",
+            "itemcode":"10000",
+            "itemnamE1":"Milk 1 l",
+            "itemnamE2":"",
+            "qty":"1",
+            "price":"1.10",
+            "amt":"1",
+            "tax":"0.1",
+            "taxr":"0.00"
+            }
+    ],
+    "currenciesXml":
+    [
+        {
+            "name":"GBP",
+            "amount":"1.10",
+            "rate":"0.00"
+            }
+    ]
+}
+
+{
+    "currency":"GBP",
+    "branchName":"S0001",
+    "invoiceNumber":"00000P0001000000066",
+    "customerName":"Brad and sons Ltd",
+    "customerVatNumber":"733885789",
+    "customerAddress":"102 Ring Road",
+    "customerTelephone":"849 5544",
+    "customerBPN":"",
+    "invoiceAmount":"1.1",
+    "invoiceTaxAmount":"0.1",
+    "istatus":"1",
+    "cashier":"Max Aries",
+    "invoiceComment":" ",
+    "itemsXml;":   [
+        {
+            "hh":"1",
+            "itemcode":"10000",
+            "itemnamE1":"Milk 1 l",
+            "itemnamE2":"",
+            "qty":"1",
+            "price":"1.10",
+            "amt":"1",
+            "tax":"0.1",
+            "taxr":"0.00"
+        }
+    ],
+     "currenciesXml":   [
+                {
+                    "name":"GBP",
+                    "amount":"1.10",
+                    "rate":"0.00"
+                }
+            ]
+    }
+
+
+
+    {
+        "currency":"GBP",
+        "branchName":"S0001",
+        "invoiceNumber":"00000P0001000000116",
+        "customerName":"",
+        "customerVatNumber":"",
+        "customerAddress":"",
+        "customerTelephone":"",
+        "customerBPN":"",
+        "invoiceAmount":"2.74",
+        "invoiceTaxAmount":"0.25",
+        "istatus":"01",
+        "cashier":"Max Aries",
+        "invoiceComment":" ",
+        "itemsXml":[
+            {
+                "hh":"1",
+                "itemcode":"10000",
+                "itemnamE1":"Milk 1 l",
+                "itemnamE2":"null",
+                "qty":"1",
+                "price":"1.10",
+                "amt":"1.1",
+                "tax":"0.1",
+                "taxr":"0.00"
+                },
+                {
+                    "hh":"2",
+                    "itemcode":"10010",
+                    "itemnamE1":"Milk 2 Liters",
+                    "itemnamE2":"null",
+                    "qty":"1",
+                    "price":"1.64",
+                    "amt":"1.64",
+                    "tax":"0.15",
+                    "taxr":"0.00"
+                    }
+                ],
+         "currenciesXml":[
+                    {
+                        "name":"GBP",
+                        "amount":"2.74",
+                        "rate":"0.00"
+                    }
+                         ]
+    }
+
+    ------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    
+{"currency":"USD","branchName":"TEL","invoiceNumber":"0000TEL-01000000099","customerName":"ABC Retail","customerVatNumber":"","customerAddress":"","customerTelephone":"","customerBPN":"","invoiceAmount":"35.16","invoiceTaxAmount":"4.59","istatus":"01","cashier":"Total Retail","invoiceComment":" ","itemsXml":[{"hh":"1","itemcode":"83-002","itemnamE1":"JARS PJ WHITE 250G","itemnamE2":"JARS PJ WHITE 250G","qty":"1","price":"10.00","amt":"10","tax":"1.31","taxr":"0.15"},{"hh":"2","itemcode":"AG-01121","itemnamE1":"KONTAKIL 60% 500ML","itemnamE2":"KONTAKIL 60%","qty":"1","price":"25.16","amt":"25.16","tax":"3.28","taxr":"0.15"}],"currenciesXml":[{"name":"USD","amount":"35.16","rate":"6500.00"}]}
+
+{
+    "Code": "0",
+    "Message": "RCPT037: [Tax Exclusive] Invalid receiptTotal - receiptTotal must be equal to sum of receiptLineTotal of all receiptLines plus sum of taxAmount of all receiptTaxes.",
+    "QRcode": "",
+    "VerificationCode": "",
+    "DeviceID": "69",
+    "FiscalDay": "14",
+    "Data": ""
+    }

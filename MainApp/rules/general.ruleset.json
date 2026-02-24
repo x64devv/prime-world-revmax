@@ -1,0 +1,43 @@
+{
+    "name": "General Ruleset",
+    "description": "General ruleset for AL language",
+    "rules": [
+        {
+            "id": "AA0001",
+            "action": "Warning",
+            "justification": "Code is Neater"
+
+        },
+        {
+            "id": "AA0005",
+            "action": "Warning",
+            "justification": "Code is Neater."
+        },
+        {
+            "id": "AW0006",
+            "action": "Warning",
+            "justification": "Not always necessary or desirable for all pages to be searchable"
+        },
+        {
+            "id": "AA0072",
+            "action": "None",
+            "justification": "Code is Neater."
+        },
+        {
+            "id": "AA0241",
+            "action": "Warning",
+            "justification": "Because this is not 1984"
+        },
+        
+        {
+            "id": "AA0136",
+            "action": "Warning",
+            "justification": "Not necessary to have code that will not be executed"
+        },
+        {
+            "id": "AA0150",
+            "action": "Warning",
+            "justification": "Not necessary if parameter value is never changed."
+        }       
+    ]
+}

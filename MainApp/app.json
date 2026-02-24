@@ -1,0 +1,42 @@
+{
+  "id": "d88ac278-51a2-403d-b6bb-f65cecd7f846",
+  "name": "Prime World (Revmax)",
+  "publisher": "Total Retail",
+  "version": "16.0.26.01201246",
+  "brief": "",
+  "description": "Contains the ZIMRA FDMS Fiscalization Functionality",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "5ecfc871-5d82-43f1-9c54-59685e82318d",
+      "publisher": "LS Retail",
+      "name": "LS Central",
+      "version": "16.1.20211207.2"
+    },
+    {
+      "id": "d88ac278-51a2-403d-b6bb-f65cecd7f838",
+      "name": "Prime World (Base)",
+      "publisher": "Total Retail",
+      "version": "16.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "16.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50099
+    }
+  ],
+  "showMyCode": true,
+  "runtime": "5.0",
+  "features": [
+    "NoImplicitWith"
+  ],
+  "target": "OnPrem"
+}

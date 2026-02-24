@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "MainApp"
+		},
+		{
+			"path": "TestApp"
+		},
+		{
+			"path": "Scripts"
+		}
+	],
+	"settings": {
+		"al.packageCachePath": "..\\.apps",
+		"git.enableSmartCommit": false,
+		"git.suggestSmartCommit": false,
+		"al.showHomeAtStartup": "Always"
+	}
+}

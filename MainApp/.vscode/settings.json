@@ -1,0 +1,24 @@
+{
+    "al.enableCodeAnalysis": true,
+    "al.codeAnalyzers": [
+        "${CodeCop}",
+        // "${PerTenantExtensionCop}",
+        "${UICop}"
+    ],
+    "al.assemblyProbingPaths": [
+        "./.netpackages"
+    ],
+    "alOutline.completionProviders": [
+        "VariableNamesWithType",
+        "VariableDataTypes"        
+    ],
+    "al.ruleSetPath": ".\\Rules\\general.ruleset.json",
+    "git.autofetch": true,
+    "CRS.RenameWithGit": false,
+    "CRS.OnSaveAlFileAction": "Rename",
+    "CRS.RemoveSuffixFromFilename": false,
+    "CRS.FileNamePattern": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.FileNamePatternExtensions": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.FileNamePatternPageCustomizations": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.ObjectNameSuffix": ".REV.PM"
+}

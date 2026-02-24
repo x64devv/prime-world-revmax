@@ -1,0 +1,3338 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+      <rd:DataSourceID>7705e95a-f383-464d-b4bf-c475a50061ff</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Tablix Name="Tablix4">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>2.86476cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>4.78561cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>1.07006cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.31333cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.22208cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.21626cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>2.84446cm</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.52239cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox251">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Item Number</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox82</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox252">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Item Description</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox83</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox3">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Price Excl VAT</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox3</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox262">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Qty</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox170</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox263">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Price</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox136</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox300">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Line Vat 15%</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Left</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox300</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox24">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>Line Total</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <BottomBorder>
+                              <Color>Black</Color>
+                              <Style>Solid</Style>
+                              <Width>1pt</Width>
+                            </BottomBorder>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <TablixRow>
+                  <Height>0.96689cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Trans__Sales_Entry___Item_No__">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Trans__Sales_Entry___Item_No__.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Trans__Sales_Entry___Item_No__</rd:DefaultName>
+                          <Style>
+                            <Border />
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Trans__Sales_Entry___ItemName2">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Trans__Sales_Entry___ItemName.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Trans__Sales_Entry___ItemName</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Trans__Sales_Entry_Unit_Price">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Trans__Sales_Entry_Unit_Price.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Trans__Sales_Entry_Unit_Price</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Trans__Sales_Entry___Quantity____3">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Trans__Sales_Entry___Quantity____1.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Trans__Sales_Entry___Quantity____1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox1">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=(Fields!Trans__Sales_Entry___Net_Amount.Value )</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Trans__Sales_Entry___VAT_Amount_____3">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Trans__Sales_Entry___VAT_Amount_____1.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <Format>n2</Format>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Trans__Sales_Entry___VAT_Amount_____1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Trans__Sales_Entry___ItemTotal____1">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Fields!Trans__Sales_Entry___ItemTotal____1.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style>
+                                <TextAlign>Center</TextAlign>
+                              </Style>
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Trans__Sales_Entry___ItemTotal____1</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Style>None</Style>
+                            </Border>
+                            <VerticalAlign>Middle</VerticalAlign>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <KeepWithGroup>After</KeepWithGroup>
+                </TablixMember>
+                <TablixMember>
+                  <Group Name="Details2" />
+                  <Visibility>
+                    <Hidden>=Fields!Trans__Sales_Entry___Item_No__.Value = ""</Hidden>
+                  </Visibility>
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>DataSet_Result</DataSetName>
+            <Top>0.84694cm</Top>
+            <Height>1.48928cm</Height>
+            <Width>18.31656cm</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Tablix>
+          <Textbox Name="Textbox264">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Exclusive Total:</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>2.40678cm</Top>
+            <Left>12.97079cm</Left>
+            <Height>0.6cm</Height>
+            <Width>2.5cm</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox265">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Vat 15 %:</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>3.04206cm</Top>
+            <Left>12.97079cm</Left>
+            <Height>0.57883cm</Height>
+            <Width>2.5cm</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Transaction_Header_Gross_Amount2">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Sum(Fields!Trans__Sales_Entry___VAT_Amount_____1.Value)</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <Format>n2</Format>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Transaction_Header_Gross_Amount</rd:DefaultName>
+            <Top>3.00946cm</Top>
+            <Left>15.49196cm</Left>
+            <Height>0.61143cm</Height>
+            <Width>2.85988cm</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox271">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Invoice Total:</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox7</rd:DefaultName>
+            <Top>3.69145cm</Top>
+            <Left>12.97079cm</Left>
+            <Height>0.55145cm</Height>
+            <Width>2.52117cm</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox272">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Sum(Fields!Trans__Sales_Entry___Net_Amount.Value)</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox8</rd:DefaultName>
+            <Top>2.40678cm</Top>
+            <Left>15.49196cm</Left>
+            <Height>0.63528cm</Height>
+            <Width>2.85988cm</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox206">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=Sum(Fields!Trans__Payment_Entry___Amount_Tendered_.Value)</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <Format>n2</Format>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox206</rd:DefaultName>
+            <Top>3.64206cm</Top>
+            <Left>15.49196cm</Left>
+            <Height>0.60084cm</Height>
+            <Width>2.85988cm</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+              <TopBorder>
+                <Color>Black</Color>
+                <Style>Solid</Style>
+                <Width>1pt</Width>
+              </TopBorder>
+              <BottomBorder>
+                <Color>Black</Color>
+                <Style>Solid</Style>
+                <Width>1pt</Width>
+              </BottomBorder>
+              <LeftBorder>
+                <Color>Black</Color>
+                <Style>Solid</Style>
+                <Width>1pt</Width>
+              </LeftBorder>
+              <RightBorder>
+                <Color>Black</Color>
+                <Style>Solid</Style>
+                <Width>1pt</Width>
+              </RightBorder>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Rectangle Name="Rectangle1">
+            <ReportItems>
+              <Image Name="RevmaxQRCode">
+                <Source>Database</Source>
+                <Value>=First(Fields!Revmax_Siganure_REV_PM.Value, "DataSet_Result")</Value>
+                <MIMEType>image/bmp</MIMEType>
+                <Sizing>FitProportional</Sizing>
+                <Top>0.28732cm</Top>
+                <Height>1.53024cm</Height>
+                <Width>2.09566cm</Width>
+                <Style>
+                  <Border>
+                    <Style>None</Style>
+                  </Border>
+                </Style>
+              </Image>
+              <Rectangle Name="Rectangle2">
+                <ReportItems>
+                  <Textbox Name="Textbox193">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=First(Fields!RevmaxVerificationCode_REV_PM.Value, "DataSet_Result")</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>Textbox192</rd:DefaultName>
+                    <Left>2.53528cm</Left>
+                    <Height>0.45889cm</Height>
+                    <Width>3.54321cm</Width>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="VerificationCode">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=Parameters!VerificationCode.Value</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>VerificationCode</rd:DefaultName>
+                    <Left>0.07056cm</Left>
+                    <Height>0.45889cm</Height>
+                    <Width>2.42944cm</Width>
+                    <ZIndex>1</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="ReceiptVerificationText">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=Parameters!ReceiptVerificationText.Value</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>ReceiptVerificationText</rd:DefaultName>
+                    <Top>0.45889cm</Top>
+                    <Left>0.10584cm</Left>
+                    <Height>0.44881cm</Height>
+                    <Width>5.97265cm</Width>
+                    <ZIndex>2</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="ReceiptNo">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=Parameters!ReceiptNo.Value</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>ReceiptNo</rd:DefaultName>
+                    <Left>6.50985cm</Left>
+                    <Height>0.45889cm</Height>
+                    <Width>1.98595cm</Width>
+                    <ZIndex>3</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="RevmaxDeviceSerialNo">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=Parameters!RevmaxDeviceSerialNo.Value</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>RevmaxDeviceSerialNo</rd:DefaultName>
+                    <Left>10.75711cm</Left>
+                    <Height>0.45889cm</Height>
+                    <Width>2.96869cm</Width>
+                    <ZIndex>4</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="FiscalDeviceID">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=Parameters!FiscalDeviceID.Value</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>FiscalDeviceID</rd:DefaultName>
+                    <Top>0.45889cm</Top>
+                    <Left>10.75711cm</Left>
+                    <Height>0.44881cm</Height>
+                    <Width>2.89813cm</Width>
+                    <ZIndex>5</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="Receipt_No_">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=First(Fields!Receipt_No_REV_PM.Value, "DataSet_Result")</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>Receipt_No_</rd:DefaultName>
+                    <Left>8.4958cm</Left>
+                    <Height>0.45889cm</Height>
+                    <Width>1.70405cm</Width>
+                    <ZIndex>6</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="Revmax_Device_Serial">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=First(Fields!Revmax_Device_Serial_REV_PM.Value, "DataSet_Result")</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>Revmax_Device_Serial</rd:DefaultName>
+                    <Left>13.7258cm</Left>
+                    <Height>0.45889cm</Height>
+                    <Width>2.31322cm</Width>
+                    <ZIndex>7</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="Revmax_Device_ID_REV_FIV">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=First(Fields!Revmax_Device_ID_REV_PM.Value, "DataSet_Result")</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>Revmax_Device_ID_REV_FIV</rd:DefaultName>
+                    <Top>0.45889cm</Top>
+                    <Left>13.69052cm</Left>
+                    <Height>0.44881cm</Height>
+                    <Width>2.31322cm</Width>
+                    <ZIndex>8</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="Fiscal_Day_REV_FIV">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=First(Fields!Fiscal_Day_REV_PM.Value, "DataSet_Result")</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>Fiscal_Day_REV_FIV</rd:DefaultName>
+                    <Top>0.45889cm</Top>
+                    <Left>8.4958cm</Left>
+                    <Height>0.44881cm</Height>
+                    <Width>1.70405cm</Width>
+                    <ZIndex>9</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                  <Textbox Name="FiscalDayNo">
+                    <CanGrow>true</CanGrow>
+                    <KeepTogether>true</KeepTogether>
+                    <Paragraphs>
+                      <Paragraph>
+                        <TextRuns>
+                          <TextRun>
+                            <Value>=Parameters!FiscalDayNo.Value</Value>
+                            <Style>
+                              <FontSize>8pt</FontSize>
+                            </Style>
+                          </TextRun>
+                        </TextRuns>
+                        <Style />
+                      </Paragraph>
+                    </Paragraphs>
+                    <rd:DefaultName>FiscalDayNo</rd:DefaultName>
+                    <Top>0.45889cm</Top>
+                    <Left>6.50985cm</Left>
+                    <Height>0.44881cm</Height>
+                    <Width>1.98595cm</Width>
+                    <ZIndex>10</ZIndex>
+                    <Style>
+                      <Border>
+                        <Style>None</Style>
+                      </Border>
+                      <PaddingLeft>2pt</PaddingLeft>
+                      <PaddingRight>2pt</PaddingRight>
+                      <PaddingTop>2pt</PaddingTop>
+                      <PaddingBottom>2pt</PaddingBottom>
+                    </Style>
+                  </Textbox>
+                </ReportItems>
+                <KeepTogether>true</KeepTogether>
+                <Top>1.06371cm</Top>
+                <Left>2.23677cm</Left>
+                <Height>0.9077cm</Height>
+                <Width>16.03902cm</Width>
+                <ZIndex>1</ZIndex>
+                <Style>
+                  <Border>
+                    <Style>None</Style>
+                  </Border>
+                </Style>
+              </Rectangle>
+              <Textbox Name="Textbox253">
+                <CanGrow>true</CanGrow>
+                <KeepTogether>true</KeepTogether>
+                <Paragraphs>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>=Parameters!TermsAndConditions.Value</Value>
+                        <Style>
+                          <FontStyle>Italic</FontStyle>
+                          <FontWeight>Bold</FontWeight>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Center</TextAlign>
+                    </Style>
+                  </Paragraph>
+                </Paragraphs>
+                <rd:DefaultName>Textbox253</rd:DefaultName>
+                <Top>0.28732cm</Top>
+                <Left>4.07565cm</Left>
+                <Height>0.6cm</Height>
+                <Width>10.68599cm</Width>
+                <ZIndex>2</ZIndex>
+                <Style>
+                  <Border>
+                    <Style>None</Style>
+                  </Border>
+                  <PaddingLeft>2pt</PaddingLeft>
+                  <PaddingRight>2pt</PaddingRight>
+                  <PaddingTop>2pt</PaddingTop>
+                  <PaddingBottom>2pt</PaddingBottom>
+                </Style>
+              </Textbox>
+            </ReportItems>
+            <KeepTogether>true</KeepTogether>
+            <Top>4.4193cm</Top>
+            <Left>0.07604cm</Left>
+            <Height>2.23038cm</Height>
+            <Width>18.27579cm</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+            </Style>
+          </Rectangle>
+          <Tablix Name="Tablix3">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn>
+                  <Width>4.905cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>4.905cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>4.24465cm</Width>
+                </TablixColumn>
+                <TablixColumn>
+                  <Width>3.91452cm</Width>
+                </TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <TablixRow>
+                  <Height>0.6cm</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox18">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Parameters!ReturnReasonDescriptiom.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox18</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox20">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=First(Fields!ReturnReasonCode.Value, "DataSet_Result")</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox20</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox22">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=Parameters!RetrievedFromReceiptNo.Value</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                    <FontWeight>Bold</FontWeight>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox22</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="Textbox25">
+                          <CanGrow>true</CanGrow>
+                          <KeepTogether>true</KeepTogether>
+                          <Paragraphs>
+                            <Paragraph>
+                              <TextRuns>
+                                <TextRun>
+                                  <Value>=First(Fields!Retrieved_from_Receipt_No_.Value, "DataSet_Result")</Value>
+                                  <Style>
+                                    <FontSize>8pt</FontSize>
+                                  </Style>
+                                </TextRun>
+                              </TextRuns>
+                              <Style />
+                            </Paragraph>
+                          </Paragraphs>
+                          <rd:DefaultName>Textbox25</rd:DefaultName>
+                          <Style>
+                            <Border>
+                              <Color>LightGrey</Color>
+                              <Style>Solid</Style>
+                            </Border>
+                            <PaddingLeft>2pt</PaddingLeft>
+                            <PaddingRight>2pt</PaddingRight>
+                            <PaddingTop>2pt</PaddingTop>
+                            <PaddingBottom>2pt</PaddingBottom>
+                          </Style>
+                        </Textbox>
+                      </CellContents>
+                    </TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers>
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+                <TablixMember />
+              </TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember />
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <Top>0.14111cm</Top>
+            <Left>0.34739cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.96917cm</Width>
+            <ZIndex>8</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Tablix>
+        </ReportItems>
+        <Height>6.95132cm</Height>
+        <Style />
+      </Body>
+      <Width>18.51456cm</Width>
+      <Page>
+        <PageHeader>
+          <Height>7.22072cm</Height>
+          <PrintOnFirstPage>true</PrintOnFirstPage>
+          <ReportItems>
+            <Textbox Name="Address">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr1.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Address</rd:DefaultName>
+              <Top>2.99148cm</Top>
+              <Left>3.18498cm</Left>
+              <Height>0.5559cm</Height>
+              <Width>5.45948cm</Width>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Address_2">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr2.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Address_2</rd:DefaultName>
+              <Top>3.61794cm</Top>
+              <Left>3.18498cm</Left>
+              <Height>0.5559cm</Height>
+              <Width>5.47679cm</Width>
+              <ZIndex>1</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="City">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr3.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>City</rd:DefaultName>
+              <Top>4.27967cm</Top>
+              <Left>3.18498cm</Left>
+              <Height>0.52061cm</Height>
+              <Width>5.47679cm</Width>
+              <ZIndex>2</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Transaction_Header__CustomerName1">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!Transaction_Header__CustomerName.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Transaction_Header__CustomerName1</rd:DefaultName>
+              <Top>2.52009cm</Top>
+              <Left>3.17853cm</Left>
+              <Height>0.48534cm</Height>
+              <Width>5.46593cm</Width>
+              <ZIndex>3</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="CopyTextCaption1">
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Lighting World (Private) Limited  t/a Prime World	</Value>
+                      <Style>
+                        <FontStyle>Normal</FontStyle>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <TextDecoration>None</TextDecoration>
+                        <Color>#000000</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>65 Mutare Rd</Value>
+                      <Style>
+                        <FontStyle>Normal</FontStyle>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <TextDecoration>None</TextDecoration>
+                        <Color>#000000</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Msasa</Value>
+                      <Style>
+                        <FontStyle>Normal</FontStyle>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <TextDecoration>None</TextDecoration>
+                        <Color>#000000</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Harare, Zimbabwe</Value>
+                      <Style>
+                        <FontStyle>Normal</FontStyle>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <TextDecoration>None</TextDecoration>
+                        <Color>#000000</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Tel : +263 772 124163</Value>
+                      <Style>
+                        <FontStyle>Normal</FontStyle>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <TextDecoration>None</TextDecoration>
+                        <Color>#000000</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>sales@primeworld.co.zw </Value>
+                      <Style>
+                        <FontStyle>Normal</FontStyle>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                        <TextDecoration>None</TextDecoration>
+                        <Color>#000000</Color>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Center</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>0pt</Top>
+              <Left>4.79748cm</Left>
+              <Height>69.43575pt</Height>
+              <Width>9.60456cm</Width>
+              <ZIndex>4</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Middle</VerticalAlign>
+              </Style>
+            </Textbox>
+            <Textbox Name="l_ReportName">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!ReportName.Value</Value>
+                      <Style>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>l_ReportName</rd:DefaultName>
+              <Top>0.16593cm</Top>
+              <Left>14.54315cm</Left>
+              <Height>0.56449cm</Height>
+              <Width>3.95314cm</Width>
+              <ZIndex>5</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox99">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>TIN No </Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                    <TextRun>
+                      <Value>: 2000528636</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox29</rd:DefaultName>
+              <Top>1.69092cm</Top>
+              <Left>14.54315cm</Left>
+              <Height>0.6cm</Height>
+              <Width>3.97141cm</Width>
+              <ZIndex>6</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox192">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>VAT No</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                    <TextRun>
+                      <Value>:220265554</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox29</rd:DefaultName>
+              <Top>0.87154cm</Top>
+              <Left>14.54315cm</Left>
+              <Height>0.67827cm</Height>
+              <Width>3.97141cm</Width>
+              <ZIndex>7</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="SalesRep">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Staff ID</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>SalesRep</rd:DefaultName>
+              <Top>3.30152cm</Top>
+              <Left>11.50431cm</Left>
+              <Height>0.46393cm</Height>
+              <Width>2.58539cm</Width>
+              <ZIndex>8</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="InvoiceDate">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Invoice Date</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>InvoiceDate</rd:DefaultName>
+              <Top>3.97712cm</Top>
+              <Left>11.50431cm</Left>
+              <Height>0.46393cm</Height>
+              <Width>2.58539cm</Width>
+              <ZIndex>9</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="InvoiceNo">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Document No.</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>InvoiceNo</rd:DefaultName>
+              <Top>4.54689cm</Top>
+              <Left>11.50431cm</Left>
+              <Height>0.53449cm</Height>
+              <Width>2.58539cm</Width>
+              <ZIndex>10</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="InvoiceNo2">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Currency</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>InvoiceNo</rd:DefaultName>
+              <Top>5.25777cm</Top>
+              <Left>11.50431cm</Left>
+              <Height>0.54618cm</Height>
+              <Width>2.58539cm</Width>
+              <ZIndex>11</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Transaction_Header__Receipt_No__1">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!Transaction_Header__Receipt_No__.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Transaction_Header__Receipt_No__1</rd:DefaultName>
+              <Top>4.54689cm</Top>
+              <Left>14.26609cm</Left>
+              <Height>0.53449cm</Height>
+              <Width>4.23259cm</Width>
+              <ZIndex>12</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Trans__Payment_Entry___Currency_Code_1">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CurrencyCode.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Trans__Payment_Entry___Currency_Code_1</rd:DefaultName>
+              <Top>5.25777cm</Top>
+              <Left>14.26609cm</Left>
+              <Height>0.54618cm</Height>
+              <Width>4.24846cm</Width>
+              <ZIndex>13</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Transaction_Header__Date3">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!Transaction_Header__Date.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <Format>d</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Transaction_Header__Date</rd:DefaultName>
+              <Top>3.90657cm</Top>
+              <Left>14.26609cm</Left>
+              <Height>0.46393cm</Height>
+              <Width>4.21431cm</Width>
+              <ZIndex>14</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Transaction_Header__Staff_ID_2">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!Transaction_Header__Staff_ID_.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Transaction_Header__Staff_ID_1</rd:DefaultName>
+              <Top>3.21711cm</Top>
+              <Left>14.26609cm</Left>
+              <Height>0.58362cm</Height>
+              <Width>4.23259cm</Width>
+              <ZIndex>15</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Trans__Sales_Entry___Store_No_">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!StoreName.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Left</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Trans__Sales_Entry___Store_No_</rd:DefaultName>
+              <Top>2.66121cm</Top>
+              <Left>14.29515cm</Left>
+              <Height>0.45007cm</Height>
+              <Width>4.21941cm</Width>
+              <ZIndex>16</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <VerticalAlign>Top</VerticalAlign>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="SalesRep2">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Store Name</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>SalesRep</rd:DefaultName>
+              <Top>2.66121cm</Top>
+              <Left>11.50431cm</Left>
+              <Height>0.48535cm</Height>
+              <Width>2.75556cm</Width>
+              <ZIndex>17</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Image Name="Image5">
+              <Source>Embedded</Source>
+              <Value>OIP</Value>
+              <Sizing>FitProportional</Sizing>
+              <Left>0.64699cm</Left>
+              <Height>1.41374cm</Height>
+              <Width>4.15049cm</Width>
+              <ZIndex>18</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+              </Style>
+            </Image>
+            <Textbox Name="Textbox412">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Customer Name:</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox412</rd:DefaultName>
+              <Top>2.52009cm</Top>
+              <Left>0.10816cm</Left>
+              <Height>0.48535cm</Height>
+              <Width>2.92926cm</Width>
+              <ZIndex>19</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="CustomerEmail">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr5.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>CustomerEmail</rd:DefaultName>
+              <Top>5.43381cm</Top>
+              <Left>3.13794cm</Left>
+              <Height>0.53175cm</Height>
+              <Width>5.47034cm</Width>
+              <ZIndex>20</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="CustomerTIN">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr6.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>CustomerTIN</rd:DefaultName>
+              <Top>6.00084cm</Top>
+              <Left>3.1488cm</Left>
+              <Height>0.49417cm</Height>
+              <Width>5.45948cm</Width>
+              <ZIndex>21</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox2">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr4.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>Textbox2</rd:DefaultName>
+              <Top>4.87084cm</Top>
+              <Left>3.17853cm</Left>
+              <Height>0.49242cm</Height>
+              <Width>5.48324cm</Width>
+              <ZIndex>22</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="CustomerTIN2">
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=Fields!CustAddr7.Value</Value>
+                      <Style>
+                        <FontFamily>Calibri</FontFamily>
+                        <FontSize>9pt</FontSize>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style />
+                </Paragraph>
+              </Paragraphs>
+              <rd:DefaultName>CustomerTIN</rd:DefaultName>
+              <Top>6.53029cm</Top>
+              <Left>3.13794cm</Left>
+              <Height>0.49417cm</Height>
+              <Width>5.45948cm</Width>
+              <ZIndex>23</ZIndex>
+              <Style>
+                <Border>
+                  <Style>None</Style>
+                </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+          </ReportItems>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+          </Style>
+        </PageHeader>
+        <PageHeight>29.7cm</PageHeight>
+        <PageWidth>21cm</PageWidth>
+        <LeftMargin>1.25cm</LeftMargin>
+        <RightMargin>1.25cm</RightMargin>
+        <TopMargin>0.25cm</TopMargin>
+        <BottomMargin>0.25cm</BottomMargin>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <ReportParameters>
+    <ReportParameter Name="l_Page">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>l_Page</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>l_Page</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="l_Total">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>l_Total</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>l_Total</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Customer">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Customer</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Customer</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Account">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Account</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Account</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="ItemNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>ItemNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>ItemNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="ItemDescription">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>ItemDescription</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>ItemDescription</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="VariantCode">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>VariantCode</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>VariantCode</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Price">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Price</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Price</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Qty">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Qty</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Qty</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Discount">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Discount</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Discount</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="NetAmount">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>NetAmount</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>NetAmount</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="VAT">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>VAT</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>VAT</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Payment">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Payment</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Payment</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Description">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Description</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Description</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="TotalPayment">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>TotalPayment</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>TotalPayment</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="AccountDescription">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>AccountDescription</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>AccountDescription</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="TenderType">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>TenderType</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>TenderType</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="ReturnReasonDescriptiom">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>ReturnReasonDescriptiom</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>ReturnReasonDescriptiom</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="RetrievedFromReceiptNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>RetrievedFromReceiptNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>RetrievedFromReceiptNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="TermsAndConditions">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>TermsAndConditions</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>TermsAndConditions</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="FiscalNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>FiscalNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>FiscalNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="RevmaxSerialNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>RevmaxSerialNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>RevmaxSerialNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="VerificationCode">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>VerificationCode</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>VerificationCode</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="ReceiptVerificationText">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>ReceiptVerificationText</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>ReceiptVerificationText</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="ReceiptNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>ReceiptNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>ReceiptNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="RevmaxDeviceSerialNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>RevmaxDeviceSerialNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>RevmaxDeviceSerialNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="FiscalDayNo">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>FiscalDayNo</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>FiscalDayNo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="FiscalDeviceID">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>FiscalDeviceID</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>FiscalDeviceID</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__Receipt_No__Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__Receipt_No__Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__Receipt_No__Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__Transaction_No__Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__Transaction_No__Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__Transaction_No__Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__DateCaption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__DateCaption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__DateCaption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__POS_Terminal_No__Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__POS_Terminal_No__Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__POS_Terminal_No__Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__Staff_ID_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__Staff_ID_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__Staff_ID_Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__Entry_Status_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__Entry_Status_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__Entry_Status_Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Transaction_Header__Transaction_Type_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Transaction_Header__Transaction_Type_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Transaction_Header__Transaction_Type_Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Trans__Payment_Entry___Currency_Code_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Trans__Payment_Entry___Currency_Code_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Trans__Payment_Entry___Currency_Code_Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Trans__Payment_Entry___Amount_in_Currency_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Trans__Payment_Entry___Amount_in_Currency_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Trans__Payment_Entry___Amount_in_Currency_Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Trans__Payment_Entry___Exchange_Rate_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Trans__Payment_Entry___Exchange_Rate_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Trans__Payment_Entry___Exchange_Rate_Caption</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Trans__Payment_Entry___Amount_Tendered_Caption">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>Trans__Payment_Entry___Amount_Tendered_Caption</Value>
+        </Values>
+      </DefaultValue>
+      <Prompt>Trans__Payment_Entry___Amount_Tendered_Caption</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <ReportParametersLayout>
+    <GridLayoutDefinition>
+      <NumberOfColumns>1</NumberOfColumns>
+      <NumberOfRows>39</NumberOfRows>
+      <CellDefinitions>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>l_Page</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>l_Total</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>2</RowIndex>
+          <ParameterName>Customer</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>3</RowIndex>
+          <ParameterName>Account</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>4</RowIndex>
+          <ParameterName>ItemNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>5</RowIndex>
+          <ParameterName>ItemDescription</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>6</RowIndex>
+          <ParameterName>VariantCode</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>7</RowIndex>
+          <ParameterName>Price</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>8</RowIndex>
+          <ParameterName>Qty</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>9</RowIndex>
+          <ParameterName>Discount</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>10</RowIndex>
+          <ParameterName>NetAmount</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>11</RowIndex>
+          <ParameterName>VAT</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>12</RowIndex>
+          <ParameterName>Payment</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>13</RowIndex>
+          <ParameterName>Description</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>14</RowIndex>
+          <ParameterName>TotalPayment</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>15</RowIndex>
+          <ParameterName>AccountDescription</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>16</RowIndex>
+          <ParameterName>TenderType</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>17</RowIndex>
+          <ParameterName>ReturnReasonDescriptiom</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>18</RowIndex>
+          <ParameterName>RetrievedFromReceiptNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>19</RowIndex>
+          <ParameterName>TermsAndConditions</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>20</RowIndex>
+          <ParameterName>FiscalNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>21</RowIndex>
+          <ParameterName>RevmaxSerialNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>22</RowIndex>
+          <ParameterName>VerificationCode</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>23</RowIndex>
+          <ParameterName>ReceiptVerificationText</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>24</RowIndex>
+          <ParameterName>ReceiptNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>25</RowIndex>
+          <ParameterName>RevmaxDeviceSerialNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>26</RowIndex>
+          <ParameterName>FiscalDayNo</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>27</RowIndex>
+          <ParameterName>FiscalDeviceID</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>28</RowIndex>
+          <ParameterName>Transaction_Header__Receipt_No__Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>29</RowIndex>
+          <ParameterName>Transaction_Header__Transaction_No__Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>30</RowIndex>
+          <ParameterName>Transaction_Header__DateCaption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>31</RowIndex>
+          <ParameterName>Transaction_Header__POS_Terminal_No__Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>32</RowIndex>
+          <ParameterName>Transaction_Header__Staff_ID_Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>33</RowIndex>
+          <ParameterName>Transaction_Header__Entry_Status_Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>34</RowIndex>
+          <ParameterName>Transaction_Header__Transaction_Type_Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>35</RowIndex>
+          <ParameterName>Trans__Payment_Entry___Currency_Code_Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>36</RowIndex>
+          <ParameterName>Trans__Payment_Entry___Amount_in_Currency_Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>37</RowIndex>
+          <ParameterName>Trans__Payment_Entry___Exchange_Rate_Caption</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>38</RowIndex>
+          <ParameterName>Trans__Payment_Entry___Amount_Tendered_Caption</ParameterName>
+        </CellDefinition>
+      </CellDefinitions>
+    </GridLayoutDefinition>
+  </ReportParametersLayout>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <EmbeddedImages>
+    <EmbeddedImage Name="OIP">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>/9j/4AAQSkZJRgABAQEAAAAAAAD/4QAuRXhpZgAATU0AKgAAAAgAAkAAAAMAAAABAJ8AAEABAAEAAAABAAAAAAAAAAD/2wBDAAoHBwkHBgoJCAkLCwoMDxkQDw4ODx4WFxIZJCAmJSMgIyIoLTkwKCo2KyIjMkQyNjs9QEBAJjBGS0U+Sjk/QD3/2wBDAQsLCw8NDx0QEB09KSMpPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT3/wAARCACyAdoDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2TtXKeO/E914atrV7OOJnnZlJkBIGB7V1fpXnfxe/48tN/wCuj/yFZVm4wbR25bShVxUITV0/8jnv+FoeIPW0/wC/R/xo/wCFo6/62v8A
+36P+NcdRXne2qdz7T+zcJ/z7X3HY/wDC0df9bX/v0f8AGlHxQ18sB/onJ/55H/GuNpyffX6in7afcUstwlv4a+4958UapcaT4XuL612efGqldwyOSAf515r/AMLQ1/1tP+/R/wAa77xzz4DvP+uaf+hLXiNdGIqSjJJO2h4+S4ShWpSlUim0zsP+FoeIPW0/79H/ABo/4Wh4g9bT/v0f8a46iub21Tuez/ZuE/59r7jsf+FoeIPW0/79H/Gj/haGv/3rX/v0f8a46ij21TuH9m4T/n2vuOx/4Whr/wDetf8Av0f8aP8AhaGv/wB61/79H/GuOoo9tU7j/s3Cf8+19x2P/C0Nf/vWv/fo/wCNH/C0Nf8AW1/79H/GuOoo9tU7i/s3Cf8APtfcdj/wtDxB62n/AH6P+NH/AAtDxB62n/fo/wCNcdRR7ap3D+zcJ/z7X3HZf8LR17/p0P8A2yP+NbGlfFg+YE1azAUn/WwEnH/AT/Q/hXmtLVKvNPczqZThKityW9ND6Msb231C0jubSVJYZBkOpyDVkGvHfhvr8mna4unyOTa3ZwFPRZOx/Hp+VexV6FKp7SNz4/H4OWErOm9V09BaK43xL42m0nUJbCztkMsYG6WQ8cgEYA+veuRuvFWtXZJfUJUB/hj+QfpWhxHsFGa8PkvLmXPmXM7567pCajEjocq7A+oYigD3SivFrbWtSszm3v7lPbzCQfwNdJpPxCu7dwmqRrcRd5EG1x+HQ/pQB6LRVaxvrfUbVLm0lWSJxwR/L2PtVmgAooooAKKKKACqeragmk6ZPeSDcsS52j+I9APxJFXKzPEOnNquh3VpGQJHUFMn+IHI/lQB5NqWp3Gq3r3V2wMjdAowFHYfh71JpOr3OjXoubUruHDKw4Yent+FVJYpLeZ4p0aOVDhlYYIp1tbTXtylvbRtJK5wqqOv/wBb3oA9osLxNQsILuLISZA4B7ZqzVLSLI6dpNraEhmijCsR3Pf9c1do
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACvOvi9/wAeWm/9dH/kK9Frzr4vf8eWm/8AXR/5Csa/8Nno5T/vkP66HltFFFeUffBTk++v1FNpyffX6imhS+E9u8d/8iHef7if+hCvEK9v8d/8iHef7if+hCvEK6sX8S9Dwsg/gT9f0QlFFFch7wUUUUAFFFFABRRRQAUUUUAFFFFAFrTJTBqtlIvVJ0b/AMeFfRi9BXzhY/8AH9bf9dV/nX0evQfSu7CbM+V4jXv035P9Dyfxt/yNd59E/wDQRWFW742/5Gu8+if+gisKu0+aNjwzoaa/qMlvJM0KJHvJUZJ5xjn611b/AA1s8HZfXIbsSFP9Kyfhz/yHbj/r3P8A6EK9JoA8i1/wzd6A6tIwlt3OFlUY59COxrGr2LxLaLfeHr2EjJERdfYryP5V44OQKAN/wjrraLqqI7H7JcMFlU/wnoG/D+VesV4Q3evZ9Buje6DYzscs8K7j7jg/qKANCisvWtftNBgSS73kyEhFRclsfy/GuRu/iTcuSLOxijXs0rFj+QoA9CoryyTx5rjtlZ4UHosQP86rv4x11zn+0GH0jUD+VAHrdFefeD9Z1fVteWK5vpJII0Z3Uqoz2HQepH5V2Gv3s2m6Hd3dvt82KPcu4ZFAEt5pNjqDA3dpDMw6M6An86dZ6ZZ6eCLO1hhz1KIBmvOv+Fhaz/06/wDfs/40H4g6zz/x6/8Afs/40Aen0VV0y4e70y1uJMeZLErtgdyM1JdXUVlay3Nw22KJSzNjoBQBNRXD3/xIjQldOs2kx0eZtoP4D/61Ylx471uYnbNFCD2SMcfnmgD1OivID4r1tuupTfgAP6UqeLNbTkajMfqAf6UAevUV5rYfELUoHAvIormPPJA2MPy4/Sutg8X6TLpjXpuRGq8NGw+cH0x3/CgDdorz3UviNcSErptssSdnl+Zj+A4H61iy+L9clJJ1B1z2
+RVXH6UAeuUV5DH4t1uNgRqMpwejKDn9K29L+ItzE6pqkCzR5wZIhtYfh0P6UAeh0VXsr2DUbVLm1kEkTjIYf54NWKACiiq19fW+m2r3F3KsUS9WP9PU+1AFmivPtT+Is8jFNLt1jTp5swyx/4D2/HNYcvi7XJSSdQkXPZFVcfpQB67RXkcXjDXISCL9mx2dVbP6V0GkfEUlxHq0AVTx50I4H1X/D8qAO8oqOGaO4hSWB1kjcZVlOQRUlABXnXxe/48tN/wCuj/yFei1518Xv+PLTf+uj/wAhWOI/hs9HKf8AfIf10PLaKKK8o++CnJ99fqKbTk++v1FNCl8J7d47/wCRDvP9xP8A0IV4hXt/jv8A5EO8/wBxP/QhXiFdWL+Jeh4WQfwJ+v6ISiiiuQ94KKKKACiiigAooooAKKKKACiiigCey/4/7f8A66r/ADr6PXoPpXzhZf8AH7b/APXRf519Hr0H0rvwmzPleI/ip/P9Dyfxt/yNd59E/wDQRWFW742/5Gu8+if+gisKuw+aOt+HP/IduP8Ar3P/AKEK9Jrzf4c/8h64/wCvc/8AoQr0dnVFLMwVR1JOBQBV1aRYtHvJG+6sDk/98mvEx0H0rvvGvim3ksn02wlWV5eJZEPyqvpnuT7dq4KgAr13wjGY/C2ng9THu/Mk/wBa8os7WW+vIbWAZkmYIvtn/DrXtdtAtrawwJ9yJAg+gGKAOM+Jn+o07/ff+Qrga774mf6jTv8Aff8AkK4GgCS3t5LqeOCBS8kjBVUHGSa3v+ED1zbnyIf93zhms7w9/wAjJpv/AF8J/OvZaAOS8C6Hc6Ul7LfQGKZ2CKCQflHJ6diT+lavi7/kVdR/65f1rYrH8Xf8irqP/XL+tAHkNIeh+lLSHofpQB7Tof8AyAbD/r3T/wBBFQ+Jv+RZ1L/rg38qm0P/AJANh/17p/6CKh8Tf8izqX/XBv5UAeO0UUUAbuneDdW1K2juIYokikG5WeTGR9BT
+r3wVrFlE0pgSZFHPktuP5dfyr0Lwv/yLGnf9cFrVoA8Jora8X20dr4ovY4lCoxV8D1ZQT+uaxaAJrW0uL6dYLSFppW6Kg/P6CugHgDWmi3FbdW/umTn+VW/ht/yFrz/rgP8A0KvRaAPEr/T7rS7k297C0UnUA8gj1B7iq1ek/ES2jk0GKcgeZFMNp9jwR/L8q82oA6XwRrL6brCWsjH7NdNsKk/dfsfx6fjXqNeGQu0c8bqcMrhgfTBr3OgBksqwxPJIwVEBZmPYCvIvEmvza/qBkJZbaMkQx9gPU+5/+tXb/EDUTaaCLdDh7p9hx/dHJ/oPxrzKgAAJIABJJ4A5zXU2HgDU7yASzvFa5GQr5ZvxA6UzwFpqX2umaRQyWqbwDyCx4H9fyr1CgDyPWvCmoaHH50oSW3zgyxn7v1B6Vi17jc28d3bS28yho5FKsD3BrxK4ha2uZoG5aKRkJ9cHH9KAOo8Ca81lfrps7k205xHk/cf/AAPT616VXhaO0bh0JDqQykdiK7n/AIWIf+eS0Ad3XnXxe/48tN/66P8AyFei1518Xv8Ajy03/ro/8hWOI/hs9HKf98h/XQ8toooryj74WlUfOv1FdDpngTXdWQSRWggiPR5ztz+HX9K1P+FV62u0iWzbnkb2/wAK1jSm9Ujgq5jhoNxc1c7jx1x4DvP+uaf+hLXiNe9eKdLuNW8L3Nja7TNIqhdxwOCD/SvNP+FX+IMZ2Wv/AH9/+tXTiacpSTSvoePkuLo0aUo1JJNvqch+NFbep+D9a0eIy3li/lLyZIyHA+uOn41iH2rjlFx0aPo6VanVXNBpryYlFFFSaBRRRQAUUUUAFFFFABRRRQBPZf8AH7b/APXRf519Hr0H0r5vtP8Aj+t/+ui/zr6QXoPpXfhNmfK8R/FT+f6Hk/jb/ka7z6J/6CKwq3fG3/I13n0T/wBBFYVdh80SRTS25LQSvGxGCyMVz+VEtxNN/rppZP8Afct/OtXwzoae
+IL+W2edoQke8MoBzyB3+tdEfhmcnGp8dswf/AGVAHCU5EaR1RFZ3Y4VVGSa9Bg+G1ojA3F9PIPRFCZ/nXQ6Z4f07R1zZ2yq+MGQ/Mx/E0AYng3ws2lL9uvlH2x1wif8APJT1/E/p0rraKKAOH+Jn+o07/ff+Qrga774mf6jTv99/5CuBoA0fD3/Iyab/ANfCfzr2WvGvD3/Iyab/ANfCfzr2WgArH8Xf8irqP/XL+tbFY/i7/kVdR/65f1oA8hpD0P0paQ9D9KAPadD/AOQDYf8AXun/AKCKh8Tf8izqX/XBv5VNof8AyAbD/r3T/wBBFQ+Jv+RZ1L/rg38qAPHaKKKAPYfC/wDyLGnf9cFrVrK8L/8AIsad/wBcFrVoA8o8c/8AI23X+7H/AOgisCt/xz/yNt1/ux/+gisCgDsfht/yFrz/AK4D/wBCr0WvOvht/wAha8/64D/0KvRaAOY+IP8AyLB/67JXmFen/EH/AJFg/wDXZK8woAcv31/3hXug6CvC1++v+8K90HQUAeefEqYnULKHnCxM+Pqcf0rjK6/4jg/23aHHBt8Z99xrkKAO3+H11a2Ntfy3VxDDuZQPMcL0B9frXR3HjLQ7fOb9HIHSMFv5V5Icd8fjU0VrcXBxBbzSH/YjLfyoA9EuPiLpkefIgupj2+UKD+Zrz/Urpb7Urm6RCizSFwpOcZq5D4W1m4+5psw93AX+daMPw/1mX/WC3hGf4pM/yFAHM07YvpXawfDWY/8AHxqKLzyI4yf5mrf/AAra2/6CM/8A3wtAHaV518Xv+PLTf+uj/wAhXotedfF7/jy03/ro/wDIVjX/AIbPRyn/AHyHz/I8uAyQACSTgACvWvBHgOPTYU1DVY1kvm+ZI2GRD/8AZe/btWN8NvCf2q4XWb2P9zGf9HVh95v730H8/pXqlY4ejpzSPUzrM25PD0np1a/IUDFFFFdh80FFFFADWUOMEAg9Qa8k+IPg/wDsidtT0+PFlKf3
+iKOImPf/AHT+h+or1yori3iu7eSC4jWSKRSrKwyCDWdWmqisdmBxk8JVU47dV5HzfRXQeL/DMvhnUygDNZzEmGQ/+gn3H69a5+vKlFxbTPvqFeFeCqQejEoooqTUKKKKACiiigAooooAmtP+P6D/AK6L/OvpBeg+lfN9p/x/Qf8AXRf519IL0H0ruwmzPleI/ip/P9Dyfxt/yNd59E/9BFYVbvjb/ka7z6J/6CKwq7T5o634c/8AIduP+vc/+hCvSa82+HP/ACHbj/r3P/oQr0mgAooooAKKKKAOH+Jn+o07/ff+Qrga774mf6jTv99/5CuBoA0fD3/Iyab/ANfCfzr2WvGvD3/Iyab/ANfCfzr2WgArH8Xf8irqP/XL+tbFY/i7/kVdR/65f1oA8hpD0P0paQ9D9KAPadD/AOQDYf8AXun/AKCKh8Tf8izqX/XBv5VNof8AyAbD/r3T/wBBFQ+Jv+RZ1L/rg38qAPHaKKKAPYfC/wDyLGnf9cFrVrK8L/8AIsad/wBcFrVoA8o8c/8AI23X+7H/AOgisCt/xz/yNt1/ux/+gisCgDsfht/yFrz/AK4D/wBCr0WvOvht/wAha8/64D/0KvRaAOY+IP8AyLB/67JXmFen/EH/AJFg/wDXZK8woAcv31/3hXug6CvC1++v+8K90HQUAcP8SrUmGxuwDhWaNj6Z5H8jXA17JruljWNIntDgOwyh9GHSvHpYnhkeKZSkiMVZTxgigDd8FXUVv4jjS4VClwpiBcZw3UfnjH416qFCgAAADsK8KBIYEEgg5BBxiu80X4hRrCsOrxvvAx50a53fUev0zQB3VFYI8baEU3fbgOOhjbP8qqXPxC0mIHyRcTt2Cx7f50AdTRXJeHvGba1rTWkkCQRtGTEAdxJHXJ+n8q62gBD0rmPFnhpvEt1psTnbbRSM85B5IwMAfX9K6jtRSlFSVmaUqsqUlOLsyK3t47WBIYUVI0UKqqMAAVLRRTM223dh
+RRRQAUUUUAFFFFAGbrmjW2vaZLZXS/K4yrAco3Zh7ivCdZ0i50PUpbK7XEkZ4YdHXswr6HrmvGfhSPxJpp8sBb2EFoX9f9k+x/Q81z16XOrrdHr5TmLws+Sb91/h5nh1FSTwyW07wzIUlRirKw5BFR15h9ummroKKKKBhRRRQAUUUUATWn/H9B/10X+dfSC9B9K+b7T/AI/oP+ui/wA6+kF6D6V3YTZnyvEfxU/n+h5P42/5Gu8+if8AoIrCr2K78N6Vf3L3F1ZRyyvjcxJyccVF/wAIfoX/AEDYfzP+Ndp80cf8Of8AkO3H/Xuf/QhXpNZ9hoWm6ZMZrG0SGRl2llz0rQoAKKKKACiiigDh/iZ/qNO/33/kK4GvadR0iy1URi+t0mEZJUNnjP0qn/wh+hf9A2H8z/jQB5n4e/5GTTf+vhP517LWTB4X0e2njngsIkljYMrDOQRWtQAVj+Lv+RV1H/rl/Wtiorq1hvbaS3uYxJFIMMp6EUAeHUh6H6V69/wh+hf9A2H8z/jR/wAIfoX/AEDYfzP+NAFvQ/8AkA2H/Xun/oIqHxN/yLOpf9cG/lWhBDHbwpDCoWONQqqOwFJc28V3bSQXCB4pF2sp7igDw6ivXf8AhD9C/wCgbD+Z/wAaP+EP0L/oGw/mf8aAJPC//Isad/1wWtWora2itLaOC3QJFGNqqOgFPkdY0Z3IVFGST2FAHlXjn/kbbr/dj/8AQRWBXp13N4Rv7lrm6lspZWAy5c5OBgfpVyPwpoEsayR6fAyOAysCcEH8aAOW+G3/ACFrz/rgP/Qq9FqhYaHp2lyPJY2qQu42sVzyKv0Acx8Qf+RYP/XZK8wr26+0+21K38i8hWaLIba3qKzv+EP0L/oGw/mf8aAPJF++v+8K90HQVhzeFvD9tC80thAkcY3MxJ4A/Gp/+Eo0UD/kJW2B/t0Aatcn4s8IDVybyw2peAYZTwJf8D711SMsiKykFWGQR3p1AHh09tNaTmG5
+ieKQdVcYNRV7Ze6faajH5d5bRTL6Ouf/ANVYk3gHRZXysU0Xskpx+uaAPLqK9NX4d6OOr3R/7aD/AAq1b+CNDt8E2hlI7yuW/wDrUAeaaPJcxatbTWUMk0sUgYLGM59fzGRXs3n/APTOT8qS3tYLSPZbQxxJ/dRQB+lS0AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAcB8RPB/wDaELatp8f+lRL++RR/rFHf6j9RXlFfS3WvJPiH4Q/sy4bVbCP/AEWVv3qKP9Wx7/Q/ofrXFiKP2l8z6bJcytbD1X6P9Dg6KKK4T6kKKKKACiiigCa0/wCP6D/rov8AOvpBeg+lfN9p/wAf0H/XRf519CanbtdaRcwxsyu8RClTgg44/Wu7CbM+V4j+Kn8/0LtFeIfb7wjm7uc45/et/jXrfhu7N74dsZ2OWMQDHPccH+Vdp80alFFFABRXkGu6vc3OuXskN1OsfmlVCyEDA4/pXe+Br5r3w3GJXZ5IHaNmY5J7j9CKAOiooooAKK8z8c6nOfEbwwXEsaQRqpCSFeTz278itn4drPLbXl1cTSyAuI03uWxgZPX6j8qAOzooooAKKKKACiiigAooooAKKKKACq2pf8gy7/64v/6Cas1W1L/kGXf/AFxf/wBBNAHiH/LMfSvbdI/5A1l/1wT/ANBFeJf8sx9K9t0j/kDWX/XBP/QRQBbooooAKKKKAM3xH/yLeo/9e7/yrxlvuGvZvEf/ACLeo/8AXu/8q8af7h+lAHuFj/x4W/8A1yX+VT1BY/8AHhb/APXJf5VPQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVFc28d1A8MyK8cilWVhkEGpaKATad0eFeL/C8vhrUyqKzWcxJhkP8A6CfcfqOa56voXW9Gttd0yWyulyjjhh1RuxHvXhOtaRc6FqUtldr8yfdYdHXsw/z7V5tejyO62Z9rlGYrEw9nN+8vxRn0UUVzHtBR
+RRQBNaf8f0H/AF0X+dfSC9B9K+b7T/j+t/8Arov86+kF6D6V3YTZnyvEfxU/n+h4zrdn9h1y9t8YCStt+h5H6EV3fw7uvN0GSAn5oJiMegPI/rXP/EO08nX45wPlniBP1Xj+WKs/Da62aheWxPEkYcD6HH/s1dp80eh1T1a7FhpN1ck48qJmH1xx+uKuVy/xAvPs/h0wg/NcSKmPUDk/yH50AeY8nk8nqTXbfDa7xc3tmTwyrKo+nB/mKw9D0tr7TNYmC58i3G3653H9FP50vhC7+x+J7NifllJiP/Ahx+uKAPW6KKp6vdCy0i7uCceXEzD644/XFAHkWsXX23Wb24zkSTMR9M4H6AV6b4NtPsfhe0BBDSAytn/aOf5YryiGFriaKFeXlYIPUknFe3wxLbwRxJ91FCj6DigCSiiuT8XeLTpH+hWO1rxhlmIyIgenHcmgDqJZooV3TSJGvq7AD9arprGnSPtS/tWb0Eyn+teTQWmp+I7xtgmu5f4mdshfqTwK05PAGspHuEUDkD7qyc/rQB6iGDqGUgg9xS143Zanqnh68ZI5JYJEOHhk+6fqp/mPzr07w9r0OvWHnRjZKh2yx5zsP+FAGtRRWF4v1a50fRRcWZUTNKqAsM4Bz/hQBu1A99ax533MK465kAxXjtzqOoanMBPc3FxIxwq7icnthRV2LwZrcqBxp5Gf77qp/U0AeqRX9nPII4bqCSQj7qSAn8hSal/yDLv/AK4v/wCgmuT8D+G7vTNQurnULfynVAkeSDnPJIx9AK6zUv8AkGXf/XF//QTQB4h/yzH0r23SP+QNZf8AXBP/AEEV4l/yzH0r23SP+QNZf9cE/wDQRQBboorN1rWbbRLI3F0SSTiOMdXPoP8AHtQBpVE91bxna88St6FwDXlOqeKdV1mYp5rxRscLBASM/lyx/wA4qW18Da1eIJHgjhB5/fPz+Q/rQB6Fr8iS+GtRMbq4+zvypz2rxx/uH6V0N74O1jS7
+Wac+WYY1JkMcuPl78dxXPP8AcP0oA9wsf+PC3/65L/Kp6gsf+PC3/wCuS/yqegAooooAKKKKACiiigBBRRyBWZrPiDTtCWNtSuPKWUkJ8hbP5ChtJXZUISm1GKuzTpa56z8caBf3cdtb3wM0rbUVo2GT9SK6DtxSUk9mOpSnTdppp+YtFFFMgKKKKACiiorm5jtIJJpmCRxqWZj0AHWgEm3ZEtFcd/wtHQP71z/36NH/AAtHQP71z/36NZ+1h3Oz6hif+fb+47GiuO/4WjoH965/79Gj/haOgf3rn/v0aPaw7h9QxX/Pt/cdh0rm/GPheLxJpx2gJdwgtDIfX+6fY/p1ql/wtDQP71z/AN+jR/wtDQP71z/36NKU6ck02jSlhMZRmpwg015Hj89vLbTyQTxtHLGxV1Ycgio66bxxrOl63q0N3piOGMe2VmTbuPb8cd/pXM8Z5rzJpKVk7o+4w1SVSkpTVm90xKKKKg3J7L/j9t/+ui/zr6PXoPpXzhZ/8f1v/wBdV/nX0evQfSu/CbM+V4j+Kn8/0OP+I9p5mk210BzDLtP0Yf4gVy3g26+y+KLMk/LITGfxHH64r0bxNafbvDt9CBlvKLr9V5H8q8itbg211BcLwYpFcfgc12HzR7jXnfxHu/M1K0tAeIoy5Huxx/Jf1r0JHEiKynKsMg15B4puzfeJL2QHIWTy1x/s8fzBoA7bwFYKnhqR5F/4+pGJ91Hy/wBD+dedypJpuoOnIktpiB25Vv8A61exaRZ/YNItLUDBiiVT9cc/rmvNvG9n9l8T3DAYWdVlHvng/qDQB6lbzLc20UyfdkQOPxGa57x7dfZ/DTxg8zyLH/X+lT+C7v7X4XtcnLQ5iP4Hj9MVz/xKuszWFqOwaU/yH9aAMPwbafa/FFoCMrETKfbA4/XFetVwHw1s8z3t2R91ViU/Xk/yFd/QBW1C7Sw0+4upPuQoXI9cdq8XubiW9uZJ5iWllYs3uT/nFemePrgw
++GXRc/vpVQ49Ov8ASvPdBtxc69YQkZVp0yPYHP8ASgD1TQNKj0fSILZVAk2hpDjlnPX/AArToooA474haUk2nJqCKBNAwVyByUPH6HH5muW8Iao2meIICWxFOfJkGfXofwOP1r0nxBALnQL6IjO6BiB7gZ/pXjQcphwcFeQfSgD3auV+In/IuJ/18J/I10lpN9os4Jv+ekav+YzXN/ET/kXE/wCvhP5GgDhfDn/Iyab/ANfC17JXjfhz/kZNN/6+Fr2SgAqtqX/IMu/+uL/+gmrNVtS/5Bl3/wBcX/8AQTQB4h/yzH0r23SP+QNZf9cE/wDQRXiX/LMfSvbdI/5A1l/1wT/0EUAWzgcnoK8f8Taw2s6zLNuPkRkpCvYKO/1PWvTfEl0bLw7fTKcMIiFPueB/OvHEQu6xjqxCj8eKAPQ/AWgJDZLqlwgaab/VZH3E9fqf5V2dRW1utraxQIAEiQIPoBipaAM3xH/yLeo/9e7/AMq8af7h+ley+I/+Rb1H/r3f+VeNP9w/SgD3Cx/48Lf/AK5L/Kp6gsf+PC3/AOuS/wAqnoAKKKKACiiigAooooAK86+L3/Hlpv8A10f+Qr0WvOvi9/x5ab/10f8AkKxr/wANno5T/vkP66Hl6s0bq8bFXU5VgeQa9q8FeL4vEVgsNwyrfwgCROm//aHt/I/hXin8qltbmezuUntpWimQ5V1PIrgo1XTfkfW5hl8MZTttJbM+kBRXm2g/FRdqw65EQw48+Jcg/Ve34Z/Cu1svEekaiAbbULeQnou8A/kea9GFWEtmfGYjA18O7Ti/XoalLUDXtsqlmuIgo7lhWLqPjjQtNU+ZfRyuP4ITvJP4f1q3JLVsxhRqVHaMW36HQZ7mvLPiJ4xS83aRp0m6JT/pEinhiP4R+PU/hWf4k+I17rEbW1irWdqeGIP7xx9e30H51xvSuKtiU1yxPpcryd05KtX3Wy/zEoooriPpQooooAKKKKACiiigAooooAns
+v+P+2/66r/Ovo9eg+lfOFj/x/wBv/wBdV/nX0evQfSu/CbM+V4j+Kn8/0BgGBUjIIwRXiN/amy1C5tT/AMspGT8j/hivb68r8d2n2XxPK4GFuI1kHueh/lXYfNHc6RqY/wCEOgvnI/d22WJPdRg/qK820C2bUvENnE4LeZMHf3A+Y/yrWttU8r4c3Ntu+c3PkgZ5wfm/o1TfDq087WZ7kj5beLAPoW/+sDQB6RXDfEq0+SyvAOhaJj9eR/I13NYXjO0+2eF7oAZaICVcf7J/wzQBhfDW7+S+syehWVR9eD/IVheN7r7T4ouADlYVWMfgMn9SaXwRdi18TwgthJ1aM/lkfqBWPfTNfalcTDl55WYfieP6UAel+BLT7N4ZicjDTu0h/kP0Aro6r2FsLLT7e2UYEUapx7CrFAHI/EfP9iW/p9oGf++TXH+E/wDkatP/AOuh/wDQTXcfECAzeGGdR/qpUc/Tp/WvP9AmFt4hsJScKJ1BPpk4/rQB7NRRRQBXv/8AkH3OenlN/KvDx9wfSvaNenFtoN9KTjbA+D7kYH868YAJAUDJPAHrQB7Vouf7Esc9fs6f+gisL4if8i4n/Xwn8jXSWUP2eyghPWONUP4DFc38RP8AkXE/6+E/kaAOF8Of8jJpv/XwteyV434c/wCRk03/AK+Fr2SgAqtqX/IMu/8Ari//AKCas1W1L/kGXf8A1xf/ANBNAHiH/LMfSvbdI/5A1l/1wT/0EV4l/wAsx9K9t0j/AJA1l/1wT/0EUAZfjgkeFLvHcpn/AL6FeY6bg6rZg9PPTP8A30K9U8W27XPhe/RQSwj3gD/ZOf6V5LHIYpI5Bn5GDDHsc0Ae50UyKVZ4UljOVdQwPsafQBm+I/8AkW9R/wCvd/5V40/3D9K9l8R/8i3qP/Xu/wDKvGn+4fpQB7hY/wDHhb/9cl/lU9QWP/Hhb/8AXJf5VPQAUUUUAFFFFABRRRQAV518Xv8Ajy03/ro/8hXotedf
+F7/jy03/AK6P/IVjiP4bPRyn/fIf10PLaKKK8o++CiiigAooooCyCiiigAooooAKKKKACiiigAooooAKKKciNI4RFLOTgKByaAehpeHbJ9Q8RafbqMlp1J/3Qcn9Aa+ggOBXB/D3wfLpKnU9RTbdSLtjjPWNT6+5/QV3lenh6bhG73Z8RnWLjiK6UHdRVri1w/xKs8wWV4B91jGx+vI/ka7isPxlafbPC92AMtGBKv8AwE5/lmug8c8p85vs3kZ+QybyPU4xXo3w7s/J0KS4Iw1xKce4Xj+ea8z3r6j25r2nQ7P+z9Fs7bGDHEob69T+pNAF+o54luIJIX+7IhU/Q8VJRQB4gDLp16cHEtvIV+hHBq74ZtPtviKxhxlRIHYey8/0qx4ztRZeKLocBZcTDPfPX9Qa0/hxaiXVrm6wCIYgoPoWP+ANAHo9FFFAFXU7JdR024tH+7NGVz6eh/A4rxeWKW1uXikBSaJirDphhXuVcf4w8ItqTm/09c3IH7yLp5mOhHuP1oA39D1WPWNKgukILMoDgfwuOorRrxez1LUdBun8iSS2kz88bjr9VNa8nj7Wnj2h4EPdlj5/WgDofiFqy2+mJp6MPOuGDMB1CDn9Tj8jXJeFNMOqeIbdNuYoj50hx0A6fmcCqlvbahr9+fKWW6nkPzOT0+p7AV6f4a8PxaBYeXkSXEh3SyAdT6D2FAGzXK/ET/kXE/6+E/ka6quV+IpA8Npk/wDLwn8jQBwvhz/kZNN/6+Fr2SvGvDhH/CS6dyP+PhO9ey0AFVtS/wCQZd/9cX/9BNWaral/yDLv/ri//oJoA8Q/5Zj6V7bpH/IGsv8Argn/AKCK8R3r5Y5HT1r27SP+QNZf9cI//QRQBZkjWWNo3GUYFSPUGvF9X02TSNTns5Af3bfKx/iU9D+Ve1VheJvDUWv2qnIju4wfLlxx9D7H9KAKXgbXEvtKWxkcfabUbcE8snY/h0/Cuqrxi6sdS0G7BnjltpUO
+UlU4B+jDrWxbfEDWIYgr/Z5yONzpg/oaAO98R/8AIt6j/wBe7/yrxp/uH6V0OpeN9U1K1kt3MEUUilXEadQfc1kWWl3upv5djbSTE8bgMKPqegoA9msf+PC3/wCuS/yqeorWMxWsMbfeVAp/AVLQAUUUUAFFFFABRRRQAGvOfi9/x56b/wBdH/kKKKxr/wANnpZR/vsP66M8woooryT78KKKKACiiigAooooAKKKKACiiigAooooAKKKKACuu+Ggz4pX/cNFFa0fjRx5h/us/Rns9LRRXrn50FR3H/HvL/un+VFFAHLjqPrXWUUUAFFFFAGJrX/H4n+4P5mptD+5N9RRRQBq0UUUAFFFFAHFfED7kP0rz2H/AFy/WiigD17wr/yAoa2aKKACs/Wf+PIf74oooAyrL/j9h/3xXS0UUAFRzf6l/wDdNFFAHLdvwrqbf/j3i/3R/KiigCSiiigChrX/ACCp/pXjd7/rjRRQBa0j/j4j/wB4V6/p3/HjD/u0UUAWqKKKACiiigAooooAKKKKAP/Z</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <rd:ReportID>e4fa09a4-0f4e-45ec-8a79-8f05025cfe62</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="ReportName">
+          <DataField>ReportName</DataField>
+        </Field>
+        <Field Name="CompanyInfo">
+          <DataField>CompanyInfo</DataField>
+        </Field>
+        <Field Name="FORMAT_TODAY_0_4_">
+          <DataField>FORMAT_TODAY_0_4_</DataField>
+        </Field>
+        <Field Name="COMPANYNAME">
+          <DataField>COMPANYNAME</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Receipt_No__">
+          <DataField>Transaction_Header__Receipt_No__</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Transaction_No__">
+          <DataField>Transaction_Header__Transaction_No__</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Date">
+          <DataField>Transaction_Header__Date</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Time">
+          <DataField>Transaction_Header__Time</DataField>
+        </Field>
+        <Field Name="Transaction_Header__POS_Terminal_No__">
+          <DataField>Transaction_Header__POS_Terminal_No__</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Staff_ID_">
+          <DataField>Transaction_Header__Staff_ID_</DataField>
+        </Field>
+        <Field Name="Transaction_Header__CustomerName">
+          <DataField>Transaction_Header__CustomerName</DataField>
+        </Field>
+        <Field Name="Transaction_Header__CustomerRec__No__">
+          <DataField>Transaction_Header__CustomerRec__No__</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Entry_Status_">
+          <DataField>Transaction_Header__Entry_Status_</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Transaction_Type_">
+          <DataField>Transaction_Header__Transaction_Type_</DataField>
+        </Field>
+        <Field Name="Transaction_Header__Store_No_">
+          <DataField>Transaction_Header__Store_No_</DataField>
+        </Field>
+        <Field Name="Revmax_Device_Serial">
+          <DataField>Revmax_Device_Serial</DataField>
+        </Field>
+        <Field Name="Fiscal_No_">
+          <DataField>Fiscal_No_</DataField>
+        </Field>
+        <Field Name="CustAddr1">
+          <DataField>CustAddr1</DataField>
+        </Field>
+        <Field Name="CustAddr2">
+          <DataField>CustAddr2</DataField>
+        </Field>
+        <Field Name="CustAddr3">
+          <DataField>CustAddr3</DataField>
+        </Field>
+        <Field Name="CustAddr4">
+          <DataField>CustAddr4</DataField>
+        </Field>
+        <Field Name="CustAddr5">
+          <DataField>CustAddr5</DataField>
+        </Field>
+        <Field Name="CustAddr6">
+          <DataField>CustAddr6</DataField>
+        </Field>
+        <Field Name="CustAddr7">
+          <DataField>CustAddr7</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr1">
+          <DataField>POSTerminalReceiptTextArr1</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr2">
+          <DataField>POSTerminalReceiptTextArr2</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr3">
+          <DataField>POSTerminalReceiptTextArr3</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr4">
+          <DataField>POSTerminalReceiptTextArr4</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr6">
+          <DataField>POSTerminalReceiptTextArr6</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr7">
+          <DataField>POSTerminalReceiptTextArr7</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr8">
+          <DataField>POSTerminalReceiptTextArr8</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr9">
+          <DataField>POSTerminalReceiptTextArr9</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr10">
+          <DataField>POSTerminalReceiptTextArr10</DataField>
+        </Field>
+        <Field Name="POSTerminalReceiptTextArr11">
+          <DataField>POSTerminalReceiptTextArr11</DataField>
+        </Field>
+        <Field Name="Revmax_Siganure_REV_PM">
+          <DataField>Revmax_Siganure_REV_PM</DataField>
+        </Field>
+        <Field Name="RevmaxVerificationCode_REV_PM">
+          <DataField>RevmaxVerificationCode_REV_PM</DataField>
+        </Field>
+        <Field Name="Receipt_No_REV_PM">
+          <DataField>Receipt_No_REV_PM</DataField>
+        </Field>
+        <Field Name="Receipt_Global_No__REV_PM">
+          <DataField>Receipt_Global_No__REV_PM</DataField>
+        </Field>
+        <Field Name="Fiscal_Day_REV_PM">
+          <DataField>Fiscal_Day_REV_PM</DataField>
+        </Field>
+        <Field Name="Revmax_Device_ID_REV_PM">
+          <DataField>Revmax_Device_ID_REV_PM</DataField>
+        </Field>
+        <Field Name="Revmax_Device_Serial_REV_PM">
+          <DataField>Revmax_Device_Serial_REV_PM</DataField>
+        </Field>
+        <Field Name="StoreName">
+          <DataField>StoreName</DataField>
+        </Field>
+        <Field Name="CurrencyCode">
+          <DataField>CurrencyCode</DataField>
+        </Field>
+        <Field Name="ReturnReasonCode">
+          <DataField>ReturnReasonCode</DataField>
+        </Field>
+        <Field Name="Retrieved_from_Receipt_No_">
+          <DataField>Retrieved_from_Receipt_No_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Store_No_">
+          <DataField>Trans__Sales_Entry___Store_No_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___POS_Terminal_No_">
+          <DataField>Trans__Sales_Entry___POS_Terminal_No_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Transaction_No_">
+          <DataField>Trans__Sales_Entry___Transaction_No_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Line_No_">
+          <DataField>Trans__Sales_Entry___Line_No_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Item_No__">
+          <DataField>Trans__Sales_Entry___Item_No__</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___ItemName">
+          <DataField>Trans__Sales_Entry___ItemName</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Variant_Code_">
+          <DataField>Trans__Sales_Entry___Variant_Code_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Price_">
+          <DataField>Trans__Sales_Entry___Price_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Price_Format">
+          <DataField>Trans__Sales_Entry___Price_Format</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Quantity____1">
+          <DataField>Trans__Sales_Entry___Quantity____1</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Quantity____1Format">
+          <DataField>Trans__Sales_Entry___Quantity____1Format</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Discount_Amount_">
+          <DataField>Trans__Sales_Entry___Discount_Amount_</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Discount_Amount_Format">
+          <DataField>Trans__Sales_Entry___Discount_Amount_Format</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Net_Amount_____1">
+          <DataField>Trans__Sales_Entry___Net_Amount_____1</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Net_Amount_____1Format">
+          <DataField>Trans__Sales_Entry___Net_Amount_____1Format</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___VAT_Amount_____1">
+          <DataField>Trans__Sales_Entry___VAT_Amount_____1</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___VAT_Amount_____1Format">
+          <DataField>Trans__Sales_Entry___VAT_Amount_____1Format</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Net_Amount">
+          <DataField>Trans__Sales_Entry___Net_Amount</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___Net_AmountFormat">
+          <DataField>Trans__Sales_Entry___Net_AmountFormat</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry_Unit_Price">
+          <DataField>Trans__Sales_Entry_Unit_Price</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___VAT_Amount">
+          <DataField>Trans__Sales_Entry___VAT_Amount</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___VAT_AmountFormat">
+          <DataField>Trans__Sales_Entry___VAT_AmountFormat</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___ItemTotal____1">
+          <DataField>Trans__Sales_Entry___ItemTotal____1</DataField>
+        </Field>
+        <Field Name="Trans__Sales_Entry___TotDiscText">
+          <DataField>Trans__Sales_Entry___TotDiscText</DataField>
+        </Field>
+        <Field Name="Transaction_Header___Total_Discount_">
+          <DataField>Transaction_Header___Total_Discount_</DataField>
+        </Field>
+        <Field Name="Transaction_Header___Total_Discount_Format">
+          <DataField>Transaction_Header___Total_Discount_Format</DataField>
+        </Field>
+        <Field Name="AmountTendered">
+          <DataField>AmountTendered</DataField>
+        </Field>
+        <Field Name="AmountTenderedFormat">
+          <DataField>AmountTenderedFormat</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Store_No_">
+          <DataField>Trans__Discount_Entry___Store_No_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___POS_Terminal_No_">
+          <DataField>Trans__Discount_Entry___POS_Terminal_No_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Transaction_No_">
+          <DataField>Trans__Discount_Entry___Transaction_No_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Line_No_">
+          <DataField>Trans__Discount_Entry___Line_No_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Offer_Type">
+          <DataField>Trans__Discount_Entry___Offer_Type</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Offer_No_">
+          <DataField>Trans__Discount_Entry___Offer_No_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Sequence_Code_">
+          <DataField>Trans__Discount_Entry___Sequence_Code_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Sequence_Function_">
+          <DataField>Trans__Discount_Entry___Sequence_Function_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___DiscountDescription">
+          <DataField>Trans__Discount_Entry___DiscountDescription</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Discount_Amount_">
+          <DataField>Trans__Discount_Entry___Discount_Amount_</DataField>
+        </Field>
+        <Field Name="Trans__Discount_Entry___Discount_Amount_Format">
+          <DataField>Trans__Discount_Entry___Discount_Amount_Format</DataField>
+        </Field>
+        <Field Name="TransSalesEntryTotal_Number">
+          <DataField>TransSalesEntryTotal_Number</DataField>
+        </Field>
+        <Field Name="DiscountSummary__Number">
+          <DataField>DiscountSummary__Number</DataField>
+        </Field>
+        <Field Name="DiscountSummary__Text002">
+          <DataField>DiscountSummary__Text002</DataField>
+        </Field>
+        <Field Name="DiscountSummary__PeriodicDiscountTEMP_Description">
+          <DataField>DiscountSummary__PeriodicDiscountTEMP_Description</DataField>
+        </Field>
+        <Field Name="DiscountSummary__PeriodicDiscountTEMP__Discount_Amount_Value_">
+          <DataField>DiscountSummary__PeriodicDiscountTEMP__Discount_Amount_Value_</DataField>
+        </Field>
+        <Field Name="DiscountSummary__PeriodicDiscountTEMP__Discount_Amount_Value_Format">
+          <DataField>DiscountSummary__PeriodicDiscountTEMP__Discount_Amount_Value_Format</DataField>
+        </Field>
+        <Field Name="DiscountSummary__NoOfPeriodicDiscountTEMP">
+          <DataField>DiscountSummary__NoOfPeriodicDiscountTEMP</DataField>
+        </Field>
+        <Field Name="DiscountSummary__Text001">
+          <DataField>DiscountSummary__Text001</DataField>
+        </Field>
+        <Field Name="DiscountSummary__TotalSummaryDisc">
+          <DataField>DiscountSummary__TotalSummaryDisc</DataField>
+        </Field>
+        <Field Name="DiscountSummary__TotalSummaryDiscFormat">
+          <DataField>DiscountSummary__TotalSummaryDiscFormat</DataField>
+        </Field>
+        <Field Name="TransIncomeExpensentry_Header__Number">
+          <DataField>TransIncomeExpensentry_Header__Number</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___Entry_Store_No_">
+          <DataField>Trans__Income_Expense___Entry_Store_No_</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___Entry_POS_Terminal_No_">
+          <DataField>Trans__Income_Expense___Entry_POS_Terminal_No_</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___Entry_Transaction_No_">
+          <DataField>Trans__Income_Expense___Entry_Transaction_No_</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___Entry_Line_No_">
+          <DataField>Trans__Income_Expense___Entry_Line_No_</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___No__">
+          <DataField>Trans__Income_Expense___No__</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___IncExpAccName">
+          <DataField>Trans__Income_Expense___IncExpAccName</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___Amount">
+          <DataField>Trans__Income_Expense___Amount</DataField>
+        </Field>
+        <Field Name="Trans__Income_Expense___AmountFormat">
+          <DataField>Trans__Income_Expense___AmountFormat</DataField>
+        </Field>
+        <Field Name="TransIncomeExpensentry_Footer__Number">
+          <DataField>TransIncomeExpensentry_Footer__Number</DataField>
+        </Field>
+        <Field Name="TransPaymentEntryHeader__Number">
+          <DataField>TransPaymentEntryHeader__Number</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Store_No_">
+          <DataField>Trans__Payment_Entry___Store_No_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___POS_Terminal_No_">
+          <DataField>Trans__Payment_Entry___POS_Terminal_No_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Transaction_No_">
+          <DataField>Trans__Payment_Entry___Transaction_No_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Line_No_">
+          <DataField>Trans__Payment_Entry___Line_No_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___TenderType">
+          <DataField>Trans__Payment_Entry___TenderType</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___PayDescription">
+          <DataField>Trans__Payment_Entry___PayDescription</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Currency_Code_">
+          <DataField>Trans__Payment_Entry___Currency_Code_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Amount_in_Currency_">
+          <DataField>Trans__Payment_Entry___Amount_in_Currency_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Amount_in_Currency_Format">
+          <DataField>Trans__Payment_Entry___Amount_in_Currency_Format</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Exchange_Rate_">
+          <DataField>Trans__Payment_Entry___Exchange_Rate_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Exchange_Rate_Format">
+          <DataField>Trans__Payment_Entry___Exchange_Rate_Format</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Amount_Tendered_">
+          <DataField>Trans__Payment_Entry___Amount_Tendered_</DataField>
+        </Field>
+        <Field Name="Trans__Payment_Entry___Amount_Tendered_Format">
+          <DataField>Trans__Payment_Entry___Amount_Tendered_Format</DataField>
+        </Field>
+        <Field Name="TransPaymentEntryFooter__Number">
+          <DataField>TransPaymentEntryFooter__Number</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
